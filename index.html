@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Líder | Padaria, Confeitaria e Lanchonete em Salto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--pr:#16120f;--lj:#e8571f;--ljd:#9c3208;--cr:#fbf0df;--cz:#2a2420;--vd:#2f7a3b}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:Barlow,sans-serif;background:var(--cr);color:var(--pr);font-size:17px;line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.08}
+section,footer{padding:72px 22px}.w{max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--lj);color:#fff;font-weight:700;padding:15px 26px;text-decoration:none;border-radius:4px;border:2px solid var(--lj);font-size:1rem}
+.btn.o{background:transparent;color:#fff;border-color:#fff}
+.lab{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+.dk .lab{color:#ffb48f}.lt .lab{color:var(--ljd)}
+/* topo */
+.top{background:var(--pr);color:#fff;padding:0}
+.top .pic{aspect-ratio:4/3;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 22px 56px;border-top:10px solid var(--lj)}
+.top h1{font-size:clamp(2.4rem,10vw,4.6rem);margin:10px 0 14px}.top h1 em{font-style:normal;color:var(--lj)}
+.top p{max-width:34ch;color:#e9ddd0;margin-bottom:24px}.bt{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--lj);color:#fff;padding:26px 22px}.faixa .w{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;align-items:center}
+.faixa b{font-family:'Alfa Slab One';font-size:2.4rem;font-weight:400;margin-right:10px}.faixa span{font-weight:600}
+/* vitrine */
+.lt{background:var(--cr)}.vit h2,.casa h2,.gal h2,.ped h2,.duv h2,.hor h2,.como h2{font-size:clamp(2rem,7vw,3.2rem);margin:8px 0 12px}
+.sub{max-width:46ch;color:#4a3f36;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:2px solid var(--pr);box-shadow:5px 5px 0 var(--lj);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:14px 14px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.num{font-family:'Alfa Slab One';color:var(--lj);font-size:1rem}.card h3{font-size:1.2rem}.card p{font-size:.92rem;color:#554a40;flex:1}
+.mini{margin-top:8px;background:var(--pr);color:#fff;text-align:center;padding:12px 8px;font-weight:700;font-size:.9rem;text-decoration:none;border-radius:3px}
+/* casa */
+.casa{background:var(--pr);color:#fff}.casa .w{display:grid;gap:30px}
+.casa .pic{aspect-ratio:4/3;overflow:hidden;border:2px solid var(--lj)}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{color:#e4d8cb;margin-bottom:14px;max-width:48ch}
+.fr{background:var(--lj);color:#fff;padding:70px 22px}.fr p{font-family:'Alfa Slab One';font-size:clamp(1.7rem,6.4vw,3rem);line-height:1.2;max-width:22ch;margin:0 auto}
+/* como */
+.como ol{list-style:none;padding:0;display:grid;gap:14px;counter-reset:s}
+.como li{counter-increment:s;background:#fff;border-left:8px solid var(--lj);padding:20px 20px 20px 22px}
+.como li::before{content:"0" counter(s);font-family:'Alfa Slab One';color:var(--lj);display:block;margin-bottom:4px}
+.como li b{display:block;font-size:1.15rem;margin-bottom:4px}
+/* galeria */
+.gal{background:var(--cz);color:#fff}.gal .sub{color:#d9ccbf}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1/1;overflow:hidden;border:2px solid #fff3}.g img{width:100%;height:100%;object-fit:cover}.g0,.g3{aspect-ratio:3/4}
+/* pedido */
+.ped{background:#ffe3cc}
+[data-pedido]{background:#fff;border:2px solid var(--pr);padding:22px;max-width:640px;display:grid;gap:14px;box-shadow:6px 6px 0 var(--pr)}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:10px}
+[data-pedido] fieldset label{border:2px solid var(--pr);padding:10px 14px;background:#fff;display:flex;align-items:center}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--pr);color:#fff;border-color:var(--pr)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--lj);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--pr);padding:10px 12px;font-family:inherit;background:#fff}
+[data-msg]{background:var(--cr);padding:12px;border-left:6px solid var(--lj);font-size:.95rem}
+.send{text-align:center}
+/* duvidas */
+.duv details{border-bottom:2px solid var(--pr);}.duv summary{font-weight:700;font-size:1.1rem;padding:14px 0}.duv details p{padding:0 0 18px;max-width:60ch;color:#4a3f36}
+/* horario */
+.hor{background:var(--pr);color:#fff}.hor .w{display:grid;gap:34px}
+.hor ul{list-style:none;padding:0;border-top:2px solid var(--lj)}.hor li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #fff3}.hor li b{color:#ffd2b8}
+.hor address{font-style:normal;font-size:1.15rem;margin:12px 0 22px;color:#f1e6d9}
+footer{background:#0c0907;color:#bfb2a5;text-align:center;padding:30px 22px 110px;font-size:.9rem}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;background:var(--lj);color:#fff;padding:15px;font-weight:700;text-decoration:none;border-radius:6px;box-shadow:0 6px 18px #0006;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+@media(min-width:900px){
+ .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .top .pic{order:2;aspect-ratio:auto;height:100%}.top .tx{order:1;display:flex;flex-direction:column;justify-content:center;padding:60px 6vw;border-top:0;border-right:10px solid var(--lj)}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.casa .w{grid-template-columns:1fr 1fr;align-items:center}
+ .como ol{grid-template-columns:repeat(3,1fr)}.gr{grid-template-columns:repeat(4,1fr)}.hor .w{grid-template-columns:1fr 1fr}.fix{display:none}}
+</style></head><body>
+<header class="top dk"><div class="pic" data-abre="0"><img src="img/fachada.jpg" alt="Fachada da Padaria e Pizzaria Líder" fetchpriority="high"></div>
+<div class="tx"><span class="lab" data-abre="1">Salto · SP</span><h1 data-abre="2">Padaria <em>Líder</em></h1><p data-abre="3">Padaria, confeitaria e lanchonete. Sanduíche, café, tortas e bolos de vitrine, todo dia.</p>
+<div class="bt" data-abre="4"><a data-btn class="btn" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><div class="w"><div><b>4,3</b><span>nota no Google</span></div><div><b>525</b><span>avaliações de clientes</span></div><div><b>06h–22h</b><span>aberto todos os dias</span></div></div></div>
+<section class="vit lt" id="vitrine"><div class="w"><span class="lab">A vitrine</span><h2>O que sai do balcão</h2><p class="sub">Toque em "Pedir" no que você quer e o WhatsApp abre com a mensagem pronta. Valores e disponibilidade do dia, a gente confirma por lá.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche" loading="lazy"></div><div class="ct"><span class="num">01</span><h3>Sanduíche</h3><p>Sanduíche e um cafezinho na mesa.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sandu%C3%ADche.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café" loading="lazy"></div><div class="ct"><span class="num">02</span><h3>Café</h3><p>O café de balcão, na xícara branca.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/chantilly.jpg" alt="Café com chantilly" loading="lazy"></div><div class="ct"><span class="num">03</span><h3>Café com chantilly</h3><p>Com calda por cima, na xícara da casa.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo confeitado" loading="lazy"></div><div class="ct"><span class="num">04</span><h3>Bolo confeitado</h3><p>Cobertura branca e granulado crocante.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20confeitado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tortas.jpg" alt="Tortas da vitrine" loading="lazy"></div><div class="ct"><span class="num">05</span><h3>Tortas da vitrine</h3><p>Tortas inteiras e fatias na vitrine refrigerada.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Tortas%20da%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/fatias.jpg" alt="Fatias" loading="lazy"></div><div class="ct"><span class="num">06</span><h3>Fatias</h3><p>Fatias de tortas e bolos, prontas para levar.</p><a data-btn class="mini" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Fatias.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa dk"><div class="w"><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Salão da Padaria Líder" loading="lazy"></div></div><div><span class="lab">A casa</span><h2>Mesa posta, balcão cheio</h2><p>Por dentro, a padaria tem balcão de salgados e pães, vitrine de doces e mesas para sentar com calma e tomar um café.</p><p>Na parede, o que a casa faz: pão francês, pão integral, croissant, grelhado, bolinhos e produtos artesanais.</p><a data-btn class="btn" href="https://maps.google.com/?cid=11271709242486097314" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<div class="fr dk"><p data-palavras>Padaria, confeitaria e lanchonete no mesmo balcão.</p></div>
+<section class="como lt"><div class="w"><span class="lab">Como pedir</span><h2>Três passos, sem fila</h2><ol><li data-entra="sobe"><b>Escolha</b>Marque abaixo o que você quer no "Monte o seu pedido".</li><li><b>Envie</b>O WhatsApp abre com tudo escrito. É só tocar em enviar.</li><li><b>Combine</b>A padaria responde com valor e disponibilidade do dia.</li></ol></div></section>
+<section class="gal dk"><div class="w"><span class="lab">Galeria</span><h2>Um olhar pela casa</h2><p class="sub">Balcão, parede, logo e mesas da Padaria Líder, da rua ao salão.</p><div class="gr"><div class="g g0"><img src="img/g-balcao.jpg" alt="Balcão de salgados" loading="lazy"></div><div class="g g1"><img src="img/g-lousa.jpg" alt="Parede da padaria" loading="lazy"></div><div class="g g2"><img src="img/g-logo.jpg" alt="Logo Líder na fachada" loading="lazy"></div><div class="g g3"><img src="img/g-mesa.jpg" alt="Mesas e balcão" loading="lazy"></div></div></div></section>
+<section class="ped lt"><div class="w"><span class="lab">Monte o pedido</span><h2>Monte o seu pedido</h2><p class="sub">Marque o que vai hoje e envie. A mensagem se escreve sozinha.</p>
+<form data-pedido="5519991050715" data-oi="Oi, Líder! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="sanduíche" checked>Sanduíche</label><label><input type="checkbox" value="café">Café</label><label><input type="checkbox" value="café com chantilly">Café com chantilly</label><label><input type="checkbox" value="bolo confeitado">Bolo confeitado</label><label><input type="checkbox" value="torta">Torta</label><label><input type="checkbox" value="fatias de bolo ou torta">Fatias</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Líder! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn send" href="https://wa.me/5519991050715" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv lt" style="padding-top:0"><div class="w"><span class="lab">Dúvidas</span><h2>Perguntas comuns</h2>
+<details><summary>Como faço um pedido?</summary><p>Marque o que quer em "Monte o seu pedido" e toque em enviar. A conversa abre no WhatsApp da padaria.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são confirmados no WhatsApp, porque variam conforme o item. Pergunte no WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp se a entrega chega até você.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a domingo, das 06:00 às 22:00, segundo a ficha da padaria no Google.</p></details>
+<details><summary>Posso ir até aí?</summary><p>Pode. Fica na R. Floriano Peixoto, 3093, Jardim Sontag, em Salto.</p></details>
+<details><summary>Dá para encomendar bolo?</summary><p>Pergunte no WhatsApp sobre encomendas, prazos e valores.</p></details></div></section>
+<section class="hor dk"><div class="w"><div><span class="lab">Horário</span><h2 style="font-size:clamp(2rem,7vw,3.2rem);margin:8px 0 18px">Aberto todo dia</h2><ul><li><span>Segunda</span><b>06:00 – 22:00</b></li><li><span>Terça</span><b>06:00 – 22:00</b></li><li><span>Quarta</span><b>06:00 – 22:00</b></li><li><span>Quinta</span><b>06:00 – 22:00</b></li><li><span>Sexta</span><b>06:00 – 22:00</b></li><li><span>Sábado</span><b>06:00 – 22:00</b></li><li><span>Domingo</span><b>06:00 – 22:00</b></li></ul></div>
+<div><span class="lab">Endereço</span><h2 style="font-size:clamp(2rem,7vw,3.2rem);margin:8px 0 0">Venha tomar um café</h2><address>R. Floriano Peixoto, 3093<br>Jardim Sontag, Salto · SP<br>CEP 13322-150</address><a data-btn class="btn" href="https://maps.google.com/?cid=11271709242486097314" target="_blank" rel="noopener">Abrir no mapa</a> <a data-btn class="btn o" href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+<footer>Padaria Líder · Padaria, Confeitaria e Lanchonete · Salto, SP</footer>
+<a class="fix" id="fix" data-btn href="https://wa.me/5519991050715?text=Oi%2C%20L%C3%ADder%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
